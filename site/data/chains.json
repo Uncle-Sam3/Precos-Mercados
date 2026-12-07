@@ -12,19 +12,19 @@
    "2025"
   ],
   "n": 16325,
-  "n_arch": 2747,
+  "n_arch": 2752,
   "oldest": "2023-08-29",
-  "n_prices": 65563,
-  "n_archive": 33067,
+  "n_prices": 65348,
+  "n_archive": 32852,
   "oldest_archive": "2023-08-29",
   "by_source": {
-   "c": 18334,
+   "c": 18245,
    "a": 295,
-   "w": 14438,
+   "w": 14312,
    "v": 32496
   },
   "has_old": true,
-  "size": 12496116,
+  "size": 12452997,
   "status": "ok"
  },
  {
@@ -33,7 +33,7 @@
   "site": "https://www.supermuffato.com.br",
   "updated": "2026-12-06",
   "hist_level": "full",
-  "old_share": 0.724,
+  "old_share": 0.725,
   "old_years": [
    "2013",
    "2014",
@@ -50,18 +50,18 @@
    "2025"
   ],
   "n": 8462,
-  "n_arch": 36792,
+  "n_arch": 37661,
   "oldest": "2013-04-30",
-  "n_prices": 158295,
-  "n_archive": 136591,
+  "n_prices": 161071,
+  "n_archive": 139367,
   "oldest_archive": "2013-04-30",
   "by_source": {
-   "c": 104098,
-   "w": 32493,
+   "c": 104370,
+   "w": 34997,
    "v": 21704
   },
   "has_old": true,
-  "size": 38993915,
+  "size": 39543930,
   "status": "ok"
  },
  {
@@ -70,7 +70,7 @@
   "site": "https://www.bistek.com.br",
   "updated": "2026-12-06",
   "hist_level": "partial",
-  "old_share": 0.3976,
+  "old_share": 0.3983,
   "old_years": [
    "2024",
    "2025"
@@ -78,17 +78,17 @@
   "n": 12944,
   "n_arch": 2961,
   "oldest": "2024-05-27",
-  "n_prices": 53275,
-  "n_archive": 29317,
+  "n_prices": 52930,
+  "n_archive": 28972,
   "oldest_archive": "2024-05-27",
   "by_source": {
-   "w": 20580,
+   "w": 20321,
    "v": 23958,
-   "a": 142,
-   "c": 8595
+   "a": 143,
+   "c": 8508
   },
   "has_old": true,
-  "size": 9469497,
+  "size": 9420294,
   "status": "ok"
  },
  {
@@ -107,17 +107,17 @@
   "n": 11471,
   "n_arch": 552,
   "oldest": "2022-08-12",
-  "n_prices": 42014,
-  "n_archive": 5396,
+  "n_prices": 41706,
+  "n_archive": 5088,
   "oldest_archive": "2022-08-12",
   "by_source": {
-   "w": 2809,
-   "a": 27,
-   "c": 2560,
+   "w": 2595,
+   "a": 24,
+   "c": 2469,
    "v": 36618
   },
   "has_old": true,
-  "size": 6019332,
+  "size": 5963367,
   "status": "ok"
  },
  {
@@ -126,7 +126,7 @@
   "site": "https://www.zonasul.com.br",
   "updated": "2026-10-28",
   "hist_level": "partial",
-  "old_share": 0.279,
+  "old_share": 0.2812,
   "old_years": [
    "2021",
    "2022",
@@ -137,17 +137,17 @@
   "n": 23964,
   "n_arch": 695,
   "oldest": "2021-01-13",
-  "n_prices": 28461,
-  "n_archive": 16482,
+  "n_prices": 29248,
+  "n_archive": 17269,
   "oldest_archive": "2021-01-13",
   "by_source": {
    "a": 458,
-   "w": 7383,
-   "c": 8641,
+   "w": 8221,
+   "c": 8590,
    "v": 11979
   },
   "has_old": true,
-  "size": 10301220,
+  "size": 10395817,
   "status": "ok"
  },
  {
@@ -165,17 +165,17 @@
   "n": 30290,
   "n_arch": 928,
   "oldest": "2023-03-14",
-  "n_prices": 29038,
-  "n_archive": 13369,
+  "n_prices": 29160,
+  "n_archive": 13491,
   "oldest_archive": "2023-03-14",
   "by_source": {
    "v": 15669,
    "a": 476,
-   "c": 5237,
-   "w": 7656
+   "c": 5236,
+   "w": 7779
   },
   "has_old": true,
-  "size": 11530334,
+  "size": 11545832,
   "status": "ok"
  },
  {
@@ -211,7 +211,7 @@
   "site": "https://www.covabra.com.br",
   "updated": "2026-12-06",
   "hist_level": "partial",
-  "old_share": 0.1355,
+  "old_share": 0.1356,
   "old_years": [
    "2024",
    "2025"
@@ -219,16 +219,16 @@
   "n": 31654,
   "n_arch": 47,
   "oldest": "2024-04-07",
-  "n_prices": 28007,
-  "n_archive": 10526,
+  "n_prices": 28009,
+  "n_archive": 10528,
   "oldest_archive": "2024-04-07",
   "by_source": {
-   "w": 7106,
+   "w": 7108,
    "v": 17481,
    "c": 3420
   },
   "has_old": true,
-  "size": 9984002,
+  "size": 9984206,
   "status": "ok"
  },
  {
@@ -237,7 +237,7 @@
   "site": "https://www.savegnago.com.br",
   "updated": "2026-12-06",
   "hist_level": "partial",
-  "old_share": 0.3657,
+  "old_share": 0.3659,
   "old_years": [
    "2016",
    "2017",
@@ -250,19 +250,19 @@
    "2025"
   ],
   "n": 17585,
-  "n_arch": 12661,
+  "n_arch": 12759,
   "oldest": "2016-11-16",
-  "n_prices": 68175,
-  "n_archive": 51755,
+  "n_prices": 69190,
+  "n_archive": 52770,
   "oldest_archive": "2016-11-16",
   "by_source": {
-   "w": 16642,
-   "c": 35066,
+   "w": 16537,
+   "c": 36186,
    "v": 16420,
    "a": 47
   },
   "has_old": true,
-  "size": 17386007,
+  "size": 17635680,
   "status": "ok"
  },
  {
@@ -271,7 +271,7 @@
   "site": "https://www.mambo.com.br",
   "updated": "2026-12-06",
   "hist_level": "partial",
-  "old_share": 0.2383,
+  "old_share": 0.2393,
   "old_years": [
    "2015",
    "2016",
@@ -284,19 +284,19 @@
    "2025"
   ],
   "n": 18928,
-  "n_arch": 12172,
+  "n_arch": 12430,
   "oldest": "2015-02-16",
-  "n_prices": 59940,
-  "n_archive": 41552,
+  "n_prices": 60650,
+  "n_archive": 42262,
   "oldest_archive": "2015-02-16",
   "by_source": {
-   "w": 29296,
+   "w": 30006,
    "v": 18388,
    "c": 12166,
    "a": 90
   },
   "has_old": true,
-  "size": 13849671,
+  "size": 13999501,
   "status": "ok"
  },
  {
@@ -327,7 +327,7 @@
    "w": 7223
   },
   "has_old": true,
-  "size": 15718730,
+  "size": 15718682,
   "status": "ok"
  },
  {
@@ -366,16 +366,16 @@
   "n": 12366,
   "n_arch": 15,
   "oldest": "2023-07-13",
-  "n_prices": 8914,
-  "n_archive": 4634,
+  "n_prices": 8923,
+  "n_archive": 4643,
   "oldest_archive": "2023-07-13",
   "by_source": {
    "v": 4280,
    "c": 2215,
-   "w": 2419
+   "w": 2428
   },
   "has_old": true,
-  "size": 4452664,
+  "size": 4453888,
   "status": "ok"
  },
  {
@@ -408,7 +408,7 @@
   "site": "https://www.bretas.com.br",
   "updated": "2026-12-06",
   "hist_level": "partial",
-  "old_share": 0.2825,
+  "old_share": 0.2852,
   "old_years": [
    "2023",
    "2024",
@@ -417,17 +417,17 @@
   "n": 28576,
   "n_arch": 25,
   "oldest": "2023-02-15",
-  "n_prices": 16295,
-  "n_archive": 16293,
+  "n_prices": 16564,
+  "n_archive": 16562,
   "oldest_archive": "2023-02-15",
   "by_source": {
-   "w": 7102,
-   "c": 9155,
+   "w": 7233,
+   "c": 9293,
    "a": 36,
    "v": 2
   },
   "has_old": true,
-  "size": 10953794,
+  "size": 11002930,
   "status": "ok"
  }
 ]
