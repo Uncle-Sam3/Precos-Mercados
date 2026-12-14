@@ -718,3 +718,13 @@
 20261108232948|https://www.obahortifruti.com.br/vinho-espanhol-matsu-picaro-tinto-750-ml/p
 20261108233710|https://www.obahortifruti.com.br/cerveja-puro-malte-heineken-long-neck-330-ml/p
 20261108234148|https://www.obahortifruti.com.br/azeite-de-oliva-com-trufas-negras-jimmy-tartufo-250-ml/p
+20260916094137|https://www.obahortifruti.com.br/cerveja-ultra-lata-sleek-michelob-350-ml/p
+20261108233814|https://www.obahortifruti.com.br/_v/segment/routing/vtex.store@2.x/product/9494/goiaba-vermelha/p
+20261108234533|https://www.obahortifruti.com.br/maca-pink-lady-kg/p
+20261108234600|https://www.obahortifruti.com.br/pizza-mussarela-oba-bem-querer-440-g/p
+20261108234718|https://www.obahortifruti.com.br/canela-em-po-oba-bem-querer-100-g/p
+20261108234911|https://www.obahortifruti.com.br/alstroemeria-nacional-maco-com-10/p
+20261108235854|https://www.obahortifruti.com.br/_v/segment/routing/vtex.store@2.x/product/4517/atum-vegetal-fazenda-futuro-150-g/p
+20261109000204|https://www.obahortifruti.com.br/esfiha-de-carne-fechada-congelada-oba-bem-querer-400-g/p
+20261109000858|https://www.obahortifruti.com.br/cerveja-coronita-extra-210-ml/p
+20261109001157|https://www.obahortifruti.com.br/violeta-pote-11/p
