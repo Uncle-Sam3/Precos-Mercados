@@ -3,37 +3,37 @@
   "id": "zaffari",
   "name": "Zaffari",
   "site": "https://www.zaffari.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
-  "old_share": 0.4645,
+  "old_share": 0.464,
   "old_years": [
    "2023",
    "2024",
    "2025"
   ],
-  "n": 16566,
-  "n_arch": 2844,
+  "n": 16588,
+  "n_arch": 2849,
   "oldest": "2023-08-29",
-  "n_prices": 72603,
-  "n_archive": 33801,
+  "n_prices": 73058,
+  "n_archive": 33878,
   "oldest_archive": "2023-08-29",
   "by_source": {
-   "c": 19237,
+   "c": 19314,
    "a": 295,
    "w": 14269,
-   "v": 38802
+   "v": 39180
   },
   "has_old": true,
-  "size": 12963874,
+  "size": 13001865,
   "status": "ok"
  },
  {
   "id": "muffato",
   "name": "Super Muffato",
   "site": "https://www.supermuffato.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "full",
-  "old_share": 0.7014,
+  "old_share": 0.6984,
   "old_years": [
    "2013",
    "2014",
@@ -49,53 +49,53 @@
    "2024",
    "2025"
   ],
-  "n": 8862,
-  "n_arch": 38369,
+  "n": 8887,
+  "n_arch": 38371,
   "oldest": "2013-04-30",
-  "n_prices": 167992,
-  "n_archive": 141739,
+  "n_prices": 168325,
+  "n_archive": 141799,
   "oldest_archive": "2013-04-30",
   "by_source": {
-   "w": 36963,
-   "c": 104776,
-   "v": 26253
+   "w": 36964,
+   "c": 104835,
+   "v": 26526
   },
   "has_old": true,
-  "size": 40271933,
+  "size": 40301967,
   "status": "ok"
  },
  {
   "id": "bistek",
   "name": "Bistek Supermercados",
   "site": "https://www.bistek.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
-  "old_share": 0.3948,
+  "old_share": 0.3959,
   "old_years": [
    "2024",
    "2025"
   ],
-  "n": 13048,
-  "n_arch": 3146,
+  "n": 13049,
+  "n_arch": 3160,
   "oldest": "2024-05-27",
-  "n_prices": 55258,
-  "n_archive": 30337,
+  "n_prices": 55401,
+  "n_archive": 30455,
   "oldest_archive": "2024-05-27",
   "by_source": {
-   "w": 21283,
-   "v": 24921,
+   "w": 21353,
+   "v": 24946,
    "a": 145,
-   "c": 8909
+   "c": 8957
   },
   "has_old": true,
-  "size": 9726102,
+  "size": 9747061,
   "status": "ok"
  },
  {
   "id": "giassi",
   "name": "Giassi Supermercados",
   "site": "https://www.giassi.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
   "old_share": 0.159,
   "old_years": [
@@ -104,20 +104,20 @@
    "2024",
    "2025"
   ],
-  "n": 11521,
+  "n": 11529,
   "n_arch": 577,
   "oldest": "2022-08-12",
-  "n_prices": 51450,
-  "n_archive": 5788,
+  "n_prices": 52249,
+  "n_archive": 5836,
   "oldest_archive": "2022-08-12",
   "by_source": {
-   "w": 2703,
+   "w": 2751,
    "a": 24,
    "c": 3061,
-   "v": 45662
+   "v": 46413
   },
   "has_old": true,
-  "size": 6410905,
+  "size": 6442228,
   "status": "ok"
  },
  {
@@ -154,7 +154,7 @@
   "id": "prezunic",
   "name": "Prezunic",
   "site": "https://www.prezunic.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
   "old_share": 0.1515,
   "old_years": [
@@ -165,79 +165,79 @@
   "n": 30480,
   "n_arch": 1000,
   "oldest": "2023-03-14",
-  "n_prices": 35056,
+  "n_prices": 35178,
   "n_archive": 14388,
   "oldest_archive": "2023-03-14",
   "by_source": {
-   "v": 20668,
+   "v": 20790,
    "a": 476,
    "c": 5312,
    "w": 8600
   },
   "has_old": true,
-  "size": 11884963,
+  "size": 11890760,
   "status": "ok"
  },
  {
   "id": "oba",
   "name": "Oba Hortifruti",
   "site": "https://www.obahortifruti.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
-  "old_share": 0.1199,
+  "old_share": 0.1195,
   "old_years": [
    "2023",
    "2024",
    "2025"
   ],
-  "n": 6301,
+  "n": 6313,
   "n_arch": 455,
   "oldest": "2023-01-19",
-  "n_prices": 9941,
+  "n_prices": 9995,
   "n_archive": 1519,
   "oldest_archive": "2023-01-19",
   "by_source": {
    "w": 1228,
-   "v": 8422,
+   "v": 8476,
    "c": 291
   },
   "has_old": true,
-  "size": 2484175,
+  "size": 2488828,
   "status": "ok"
  },
  {
   "id": "covabra",
   "name": "Covabra Supermercados",
   "site": "https://www.covabra.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
   "old_share": 0.1352,
   "old_years": [
    "2024",
    "2025"
   ],
-  "n": 31761,
+  "n": 31762,
   "n_arch": 47,
   "oldest": "2024-04-07",
-  "n_prices": 31875,
+  "n_prices": 32151,
   "n_archive": 10948,
   "oldest_archive": "2024-04-07",
   "by_source": {
    "w": 7528,
-   "v": 20927,
+   "v": 21203,
    "c": 3420
   },
   "has_old": true,
-  "size": 10160967,
+  "size": 10169367,
   "status": "ok"
  },
  {
   "id": "savegnago",
   "name": "Savegnago",
   "site": "https://www.savegnago.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
-  "old_share": 0.3643,
+  "old_share": 0.3641,
   "old_years": [
    "2016",
    "2017",
@@ -249,29 +249,29 @@
    "2024",
    "2025"
   ],
-  "n": 17819,
+  "n": 17845,
   "n_arch": 12790,
   "oldest": "2016-11-16",
-  "n_prices": 71194,
+  "n_prices": 71302,
   "n_archive": 53287,
   "oldest_archive": "2016-11-16",
   "by_source": {
    "w": 17061,
    "c": 36179,
-   "v": 17907,
+   "v": 18015,
    "a": 47
   },
   "has_old": true,
-  "size": 18211180,
+  "size": 18221823,
   "status": "ok"
  },
  {
   "id": "mambo",
   "name": "Mambo Supermercados",
   "site": "https://www.mambo.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
-  "old_share": 0.2413,
+  "old_share": 0.2409,
   "old_years": [
    "2015",
    "2016",
@@ -283,27 +283,27 @@
    "2024",
    "2025"
   ],
-  "n": 19084,
+  "n": 19098,
   "n_arch": 12552,
   "oldest": "2015-02-16",
-  "n_prices": 61901,
+  "n_prices": 61998,
   "n_archive": 42612,
   "oldest_archive": "2015-02-16",
   "by_source": {
    "w": 30357,
-   "v": 19289,
+   "v": 19386,
    "c": 12165,
    "a": 90
   },
   "has_old": true,
-  "size": 14134448,
+  "size": 14140743,
   "status": "ok"
  },
  {
   "id": "supernosso",
   "name": "Super Nosso",
   "site": "https://www.supernosso.com",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
   "old_share": 0.1969,
   "old_years": [
@@ -315,47 +315,47 @@
    "2024",
    "2025"
   ],
-  "n": 36593,
+  "n": 36597,
   "n_arch": 2019,
   "oldest": "2019-09-17",
-  "n_prices": 72729,
+  "n_prices": 72964,
   "n_archive": 19253,
   "oldest_archive": "2019-09-17",
   "by_source": {
-   "v": 53476,
+   "v": 53711,
    "w": 7348,
    "c": 11905
   },
   "has_old": true,
-  "size": 16136120,
+  "size": 16144391,
   "status": "ok"
  },
  {
   "id": "paguemenos",
   "name": "Super Pague Menos",
   "site": "https://www.superpaguemenos.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "none",
   "old_share": 0.0,
   "old_years": [],
-  "n": 17906,
+  "n": 17910,
   "n_arch": 0,
   "oldest": "2026-10-23",
-  "n_prices": 31693,
+  "n_prices": 31922,
   "n_archive": 0,
   "oldest_archive": null,
   "by_source": {
-   "v": 31693
+   "v": 31922
   },
   "has_old": false,
-  "size": 5907497,
+  "size": 5917637,
   "status": "ok"
  },
  {
   "id": "mercantil",
   "name": "Mercantil Rodrigues / Atacado",
   "site": "https://www.mercantilatacado.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
   "old_share": 0.1857,
   "old_years": [
@@ -366,47 +366,47 @@
   "n": 12366,
   "n_arch": 15,
   "oldest": "2023-07-13",
-  "n_prices": 9150,
+  "n_prices": 9153,
   "n_archive": 4744,
   "oldest_archive": "2023-07-13",
   "by_source": {
-   "v": 4406,
+   "v": 4409,
    "c": 2215,
    "w": 2529
   },
   "has_old": true,
-  "size": 4470392,
+  "size": 4470499,
   "status": "ok"
  },
  {
   "id": "atacadao",
   "name": "Atacadão",
   "site": "https://www.atacadao.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
   "old_share": 0.0001,
   "old_years": [
    "2025"
   ],
-  "n": 57371,
+  "n": 57384,
   "n_arch": 0,
   "oldest": "2025-08-12",
-  "n_prices": 37139,
+  "n_prices": 38091,
   "n_archive": 4,
   "oldest_archive": "2025-08-12",
   "by_source": {
-   "v": 37135,
+   "v": 38087,
    "w": 4
   },
   "has_old": true,
-  "size": 15227691,
+  "size": 15258415,
   "status": "ok"
  },
  {
   "id": "bretas",
   "name": "Bretas",
   "site": "https://www.bretas.com.br",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hist_level": "partial",
   "old_share": 0.2856,
   "old_years": [
