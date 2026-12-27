@@ -14,17 +14,17 @@
   "n": 16660,
   "n_arch": 2869,
   "oldest": "2023-08-29",
-  "n_prices": 74306,
-  "n_archive": 34368,
+  "n_prices": 73697,
+  "n_archive": 33759,
   "oldest_archive": "2023-08-29",
   "by_source": {
-   "c": 19621,
+   "c": 19525,
    "a": 295,
-   "w": 14452,
+   "w": 13939,
    "v": 39938
   },
   "has_old": true,
-  "size": 13150390,
+  "size": 13054646,
   "status": "ok"
  },
  {
@@ -33,7 +33,7 @@
   "site": "https://www.supermuffato.com.br",
   "updated": "2026-12-27",
   "hist_level": "full",
-  "old_share": 0.694,
+  "old_share": 0.6946,
   "old_years": [
    "2013",
    "2014",
@@ -50,18 +50,18 @@
    "2025"
   ],
   "n": 8943,
-  "n_arch": 38384,
+  "n_arch": 39657,
   "oldest": "2013-04-30",
-  "n_prices": 169843,
-  "n_archive": 142057,
+  "n_prices": 172895,
+  "n_archive": 145109,
   "oldest_archive": "2013-04-30",
   "by_source": {
-   "w": 36973,
-   "c": 105084,
+   "w": 40091,
+   "c": 105018,
    "v": 27786
   },
   "has_old": true,
-  "size": 40421456,
+  "size": 41023798,
   "status": "ok"
  },
  {
@@ -78,17 +78,17 @@
   "n": 13056,
   "n_arch": 3237,
   "oldest": "2024-05-27",
-  "n_prices": 55953,
-  "n_archive": 30930,
+  "n_prices": 55435,
+  "n_archive": 30412,
   "oldest_archive": "2024-05-27",
   "by_source": {
-   "w": 21677,
+   "w": 21199,
    "v": 25023,
-   "a": 145,
-   "c": 9108
+   "a": 146,
+   "c": 9067
   },
   "has_old": true,
-  "size": 9837602,
+  "size": 9772036,
   "status": "ok"
  },
  {
@@ -107,17 +107,17 @@
   "n": 11529,
   "n_arch": 583,
   "oldest": "2022-08-12",
-  "n_prices": 54824,
-  "n_archive": 6360,
+  "n_prices": 54401,
+  "n_archive": 5937,
   "oldest_archive": "2022-08-12",
   "by_source": {
-   "w": 3051,
+   "w": 2639,
    "a": 24,
-   "c": 3285,
+   "c": 3274,
    "v": 48464
   },
   "has_old": true,
-  "size": 6601697,
+  "size": 6543561,
   "status": "ok"
  },
  {
@@ -126,7 +126,7 @@
   "site": "https://www.zonasul.com.br",
   "updated": "2026-10-28",
   "hist_level": "partial",
-  "old_share": 0.2831,
+  "old_share": 0.2834,
   "old_years": [
    "2021",
    "2022",
@@ -135,19 +135,19 @@
    "2025"
   ],
   "n": 23964,
-  "n_arch": 705,
+  "n_arch": 947,
   "oldest": "2021-01-13",
-  "n_prices": 30052,
-  "n_archive": 18073,
+  "n_prices": 30860,
+  "n_archive": 18881,
   "oldest_archive": "2021-01-13",
   "by_source": {
    "a": 458,
-   "w": 8870,
+   "w": 9678,
    "c": 8745,
    "v": 11979
   },
   "has_old": true,
-  "size": 10519751,
+  "size": 10664517,
   "status": "ok"
  },
  {
@@ -165,17 +165,17 @@
   "n": 30705,
   "n_arch": 1000,
   "oldest": "2023-03-14",
-  "n_prices": 35728,
-  "n_archive": 14388,
+  "n_prices": 35785,
+  "n_archive": 14445,
   "oldest_archive": "2023-03-14",
   "by_source": {
    "v": 21340,
    "a": 476,
    "c": 5312,
-   "w": 8600
+   "w": 8657
   },
   "has_old": true,
-  "size": 11968693,
+  "size": 11976366,
   "status": "ok"
  },
  {
@@ -191,18 +191,18 @@
    "2025"
   ],
   "n": 6317,
-  "n_arch": 455,
+  "n_arch": 457,
   "oldest": "2023-01-19",
-  "n_prices": 10093,
-  "n_archive": 1519,
+  "n_prices": 10158,
+  "n_archive": 1584,
   "oldest_archive": "2023-01-19",
   "by_source": {
-   "w": 1228,
+   "w": 1293,
    "v": 8574,
    "c": 291
   },
   "has_old": true,
-  "size": 2493646,
+  "size": 2501737,
   "status": "ok"
  },
  {
@@ -250,19 +250,19 @@
    "2025"
   ],
   "n": 17996,
-  "n_arch": 12790,
+  "n_arch": 12791,
   "oldest": "2016-11-16",
-  "n_prices": 71544,
-  "n_archive": 53287,
+  "n_prices": 71700,
+  "n_archive": 53443,
   "oldest_archive": "2016-11-16",
   "by_source": {
-   "w": 17061,
-   "c": 36179,
+   "w": 17204,
+   "c": 36192,
    "v": 18257,
    "a": 47
   },
   "has_old": true,
-  "size": 18272039,
+  "size": 18393998,
   "status": "ok"
  },
  {
@@ -284,19 +284,19 @@
    "2025"
   ],
   "n": 19103,
-  "n_arch": 12552,
+  "n_arch": 13032,
   "oldest": "2015-02-16",
-  "n_prices": 62214,
-  "n_archive": 42612,
+  "n_prices": 62742,
+  "n_archive": 43140,
   "oldest_archive": "2015-02-16",
   "by_source": {
-   "w": 30357,
+   "w": 30885,
    "v": 19602,
    "c": 12165,
    "a": 90
   },
   "has_old": true,
-  "size": 14149544,
+  "size": 14259084,
   "status": "ok"
  },
  {
@@ -318,16 +318,16 @@
   "n": 36604,
   "n_arch": 2019,
   "oldest": "2019-09-17",
-  "n_prices": 73935,
-  "n_archive": 19253,
+  "n_prices": 73936,
+  "n_archive": 19254,
   "oldest_archive": "2019-09-17",
   "by_source": {
    "v": 54682,
-   "w": 7348,
-   "c": 11905
+   "w": 7347,
+   "c": 11907
   },
   "has_old": true,
-  "size": 16175284,
+  "size": 16175607,
   "status": "ok"
  },
  {
@@ -366,16 +366,16 @@
   "n": 12366,
   "n_arch": 15,
   "oldest": "2023-07-13",
-  "n_prices": 9212,
-  "n_archive": 4744,
+  "n_prices": 9216,
+  "n_archive": 4748,
   "oldest_archive": "2023-07-13",
   "by_source": {
    "v": 4468,
    "c": 2215,
-   "w": 2529
+   "w": 2533
   },
   "has_old": true,
-  "size": 4472219,
+  "size": 4472770,
   "status": "ok"
  },
  {
@@ -408,7 +408,7 @@
   "site": "https://www.bretas.com.br",
   "updated": "2026-12-27",
   "hist_level": "partial",
-  "old_share": 0.2856,
+  "old_share": 0.286,
   "old_years": [
    "2023",
    "2024",
@@ -417,17 +417,17 @@
   "n": 28576,
   "n_arch": 25,
   "oldest": "2023-02-15",
-  "n_prices": 16681,
-  "n_archive": 16679,
+  "n_prices": 19139,
+  "n_archive": 19137,
   "oldest_archive": "2023-02-15",
   "by_source": {
-   "w": 7345,
-   "c": 9298,
+   "w": 9802,
+   "c": 9299,
    "a": 36,
    "v": 2
   },
   "has_old": true,
-  "size": 11018756,
+  "size": 11305992,
   "status": "ok"
  }
 ]
